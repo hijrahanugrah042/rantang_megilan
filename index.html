@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RANTANG MEGILAN - Katalog UMKM Lamongan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="logo-container">
+            <div class="logos">
+                <img src="logo-lamongan-resmi.png" alt="Logo Lamongan Resmi" class="logo lamongan-logo">
+                <img src="logo-megilan.png" alt="Logo Megilan" class="logo megilan-logo">
+            </div>
+            <h1>RANTANG MEGILAN</h1>
+            <p>Katalog UMKM Kuliner Khas Lamongan</p>
+        </div>
+        <nav>
+            <a href="#makanan">Makanan</a>
+            <a href="#minuman">Minuman</a>
+            <a href="#jajanan">Jajanan</a>
+            <button id="btn-open-register">Publikasi UMKM Anda</button>
+            <button id="btn-open-cart">Keranjang (<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="publikasi" class="info-box">
+            <h2>📢 Ingin Jual Dagangan Anda di Sini?</h2>
+            <p>RANTANG MEGILAN adalah pusat promosi dan penjualan UMKM Lamongan. Klik tombol **"Publikasi UMKM Anda"** di atas untuk proses pendaftaran dan penjualan.</p>
+        </section>
+
+        <section id="makanan" class="category">
+            <h2>🥘 Makanan Khas Lamongan</h2>
+            <div class="product-grid">
+                <div class="product-card" data-id="M001" data-price="15000">
+                    <img src="soto ayam.png" alt="Foto Soto Ayam Lamongan">
+                    <h3>Soto Ayam Lamongan</h3>
+                    <p>Soto kuah kuning kental dengan koya gurih.</p>
+                    <p class="price">Rp 15.000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+                <div class="product-card" data-id="M002" data-price="12000">
+                    <img src="Nasiboran.png" alt="Foto Nasi Boran Khas Lamongan">
+                    <h3>Nasi Boran</h3>
+                    <p>Nasi dengan lauk khas, sambal pedas, dan serundeng istimewa.</p>
+                    <p class="price">Rp 12.000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+                <div class="product-card" data-id="M003" data-price="14000">
+                    <img src="Tahu Campur.png" alt="Foto Tahu Campur Lamongan">
+                    <h3>Tahu Campur</h3>
+                    <p>Campuran tahu, mie, lontong, tauge, dan daging dengan kuah petis.</p>
+                    <p class="price">Rp 14.000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+                <div class="product-card" data-id="M004" data-price="10000">
+                    <img src="pecel lele.png" alt="Foto Pecel Lele Lamongan">
+                    <h3>Pecel Lele</h3>
+                    <p>Nasi dengan lauk lele goreng, lalapan, dan sambal.</p>
+                    <p class="price">Rp 10.000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </section>
+        
+        <hr>
+
+        <section id="minuman" class="category">
+            <h2>🍹 Minuman Penyegar</h2>
+            <div class="product-grid">
+                <div class="product-card" data-id="D001" data-price="8000">
+                    <img src="Es-Batil.jpg" alt="Foto Es Batil">
+                    <h3>Es Batil</h3>
+                    <p>Es campur khas Lamongan dengan isian lengkap dan siraman santan.</p>
+                    <p class="price">Rp 8.000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+                <div class="product-card" data-id="D002" data-price="7000">
+                    <img src="es-dawet-siwalan-di-lamongan.png" alt="Foto Es Dawet Siwalan">
+                    <h3>Es Dawet Siwalan</h3>
+                    <p>Dawet dengan nangka siwalan, gula merah, dan santan.</p>
+                    <p class="price">Rp 7.000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="jajanan" class="category">
+            <h2>🍰 Jajanan Khas Lamongan</h2>
+            <div class="product-grid">
+                <div class="product-card" data-id="S001" data-price="5000">
+                    <img src="Wingko Babat.png" alt="Foto Wingko Babat">
+                    <h3>Wingko Babat</h3>
+                    <p>Kue kelapa muda bakar yang manis dan legit, asal kota Babat.</p>
+                    <p class="price">Rp 5.000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+                <div class="product-card" data-id="S002" data-price="4000">
+                    <img src="Jumbrek.png" alt="Foto Jumbrek">
+                    <h3>Jumbrek</h3>
+                    <p>Jajanan tradisional dari tepung beras dan gula merah yang dibungkus daun siwalan.</p>
+                    <p class="price">Rp 4.000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 RANTANG MEGILAN | Didukung oleh UMKM Lamongan</p>
+    </footer>
+
+    <div id="register-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Daftar UMKM Anda</h2>
+            <form id="umkm-register-form">
+                <label for="umkm-name">Nama UMKM:</label>
+                <input type="text" id="umkm-name" name="umkm-name" required>
+
+                <label for="umkm-owner">Nama Pemilik:</label>
+                <input type="text" id="umkm-owner" name="umkm-owner" required>
+
+                <label for="umkm-phone">No. Telepon/WA:</label>
+                <input type="tel" id="umkm-phone" name="umkm-phone" required>
+                
+                <label for="umkm-address">Alamat (Untuk Verifikasi Lokasi):</label>
+                <textarea id="umkm-address" name="umkm-address" required></textarea>
+
+                <p class="disclaimer">Data ini akan diverifikasi oleh tim RANTANG MEGILAN sebelum produk Anda ditampilkan. Ini adalah simulasi pendaftaran.</p>
+                
+                <button type="submit">Daftar Sekarang</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>🛒 Keranjang Belanja Anda</h2>
+            <div id="cart-items">
+                <p id="empty-cart-message">Keranjang Anda kosong.</p>
+            </div>
+            <div id="cart-summary">
+                <p>Total: **Rp <span id="cart-total">0</span>**</p>
+            </div>
+            <button id="checkout-btn" disabled>Lanjutkan ke Pembayaran</button>
+        </div>
+    </div>
+    
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>🛍️ Checkout & Pembayaran COD</h2>
+            <form id="checkout-form">
+                <h3>Detail Pengiriman</h3>
+                <label for="buyer-name">Nama Pembeli:</label>
+                <input type="text" id="buyer-name" name="buyer-name" required>
+
+                <label for="buyer-phone">No. Telepon/WA:</label>
+                <input type="tel" id="buyer-phone" name="buyer-phone" required>
+
+                <label for="buyer-address">Alamat Lengkap Pengiriman:</label>
+                <textarea id="buyer-address" name="buyer-address" required></textarea>
+
+                <h3>Ringkasan Pesanan</h3>
+                <div id="order-summary-details">
+                    </div>
+                <p class="total-checkout">Total Belanja: **Rp <span id="checkout-total">0</span>**</p>
+
+                <div class="payment-method">
+                    <input type="radio" id="cod" name="payment-method" value="COD" checked>
+                    <label for="cod">Bayar di Tempat (COD) - Khusus Lamongan</label>
+                </div>
+                
+                <p class="disclaimer">Ini adalah simulasi pemesanan. Pesanan akan dikonfirmasi manual melalui WhatsApp (di versi nyata).</p>
+                
+                <button type="submit">Konfirmasi Pesanan COD</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
